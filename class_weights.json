@@ -1,0 +1,12 @@
+{
+  "actinic_keratosis": 1.4536,
+  "eczema": 0.821,
+  "fungal_infection": 1.3842,
+  "melanoma": 0.7326,
+  "nail_fungus": 0.7673,
+  "normal_skin": 0.7651,
+  "psoriasis": 2.0947,
+  "scabies": 3.4431,
+  "seborrheic_keratoses": 0.7938,
+  "viral_infections": 0.7306
+}
