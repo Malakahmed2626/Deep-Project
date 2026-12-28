@@ -1,0 +1,24 @@
+{
+  "exp_id": "exp06_pretrained_effnet_b0",
+  "note": "EfficientNet-B0 pretrained, aug=basic (exp05 strong aug gave no gain)",
+  "model": "pretrained",
+  "model_kwargs": {
+    "arch": "efficientnet_b0",
+    "dropout": 0.3
+  },
+  "norm": "imagenet",
+  "aug": "basic",
+  "img_size": 224,
+  "weighted_sampler": false,
+  "loss": "ce_weighted",
+  "label_smoothing": 0.0,
+  "batch_size": 32,
+  "epochs": 25,
+  "lr": 0.0003,
+  "weight_decay": 0.0001,
+  "scheduler": "cosine",
+  "patience": 8,
+  "amp": true,
+  "seed": 42,
+  "num_workers": 2
+}
