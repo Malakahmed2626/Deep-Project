@@ -1,0 +1,29 @@
+{
+  "exp_id": "exp01_baseline",
+  "note": "SimpleCNN 4 blocks from scratch, weighted CE, aug=basic",
+  "model": "simple_cnn",
+  "model_kwargs": {
+    "widths": [
+      32,
+      64,
+      128,
+      256
+    ],
+    "dropout": 0.3
+  },
+  "norm": "dataset",
+  "aug": "basic",
+  "img_size": 224,
+  "weighted_sampler": false,
+  "loss": "ce_weighted",
+  "label_smoothing": 0.0,
+  "batch_size": 32,
+  "epochs": 40,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "scheduler": "cosine",
+  "patience": 10,
+  "amp": true,
+  "seed": 42,
+  "num_workers": 2
+}

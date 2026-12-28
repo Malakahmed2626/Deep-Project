@@ -1,0 +1,29 @@
+{
+  "exp_id": "exp02_wider",
+  "note": "widths x2: [64,128,256,512] (exp01 was underfitting)",
+  "model": "simple_cnn",
+  "model_kwargs": {
+    "widths": [
+      64,
+      128,
+      256,
+      512
+    ],
+    "dropout": 0.3
+  },
+  "norm": "dataset",
+  "aug": "basic",
+  "img_size": 224,
+  "weighted_sampler": false,
+  "loss": "ce_weighted",
+  "label_smoothing": 0.0,
+  "batch_size": 32,
+  "epochs": 40,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "scheduler": "cosine",
+  "patience": 10,
+  "amp": true,
+  "seed": 42,
+  "num_workers": 2
+}
